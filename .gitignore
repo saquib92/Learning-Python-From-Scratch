@@ -1,0 +1,22 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+env*/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter-generated files
+.ipynb_checkpoints/
+
+# Editor settings
+.vscode/

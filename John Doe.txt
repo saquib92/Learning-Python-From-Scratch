@@ -1,0 +1,6 @@
+
+John Doe is a nice guy. He lives in Nyc and he works with python his favorite package is pandas
+
+
+John Doe initially lives in Phoenix, Arizona. He is very nice guy
+
