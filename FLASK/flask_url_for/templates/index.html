@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- <link rel="stylesheet" href="/static/anotherstyle.css" --> without doing this you can use url_for function so
+    that you do not need to check the path and folder repeatedly
+    <link rel="stylesheet" href={{url_for('static', filename='anotherstyle.css' )}}>
+    <title>Document</title>
+</head>
+
+<body>
+    {{ lipsum(n=34, html=True, min=10, max=50) }}
+</body>
+
+</html>
